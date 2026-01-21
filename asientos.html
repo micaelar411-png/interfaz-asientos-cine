@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Selección de Asientos - Cine</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+  <div class="cinema">
+
+    <h1>Selecciona tus Asientos</h1>
+
+    <div class="screen">PANTALLA</div>
+
+    <div class="seating" id="seating"></div>
+
+    <div class="legend">
+      <div class="legend-item">
+        <div class="seat available"></div> Disponible
+      </div>
+      <div class="legend-item">
+        <div class="seat selected"></div> Seleccionado
+      </div>
+      <div class="legend-item">
+        <div class="seat occupied"></div> Ocupado
+      </div>
+    </div>
+
+    <div class="summary">
+      <div>
+        <small>Asientos seleccionados</small>
+        <strong id="selectedSeats">Ninguno</strong>
+      </div>
+
+      <div class="total">
+        <small>Total</small>
+        <strong>$<span id="total">0</span></strong>
+      </div>
+
+      <button id="buyBtn" class="buy-btn" disabled>
+        Comprar entradas
+      </button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
